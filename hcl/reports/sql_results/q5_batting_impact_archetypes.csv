@@ -1,0 +1,41 @@
+player_id,player_name,role,total_runs,boundary_pct,strike_rate,batting_archetype
+PL022,David Warner-J,Batter,1022,56.95,141.75,Elite Power Anchor
+PL037,Travis Head-M,Batter,894,59.73,145.37,Explosive Finisher
+PL038,Heinrich Klaasen-S,Wicketkeeper,838,54.18,133.88,Support / Tail
+PL003,Surya Bhosale,Batter,830,59.28,145.61,Explosive Finisher
+PL006,Ruturaj Nair,Batter,746,57.37,139.44,Support / Tail
+PL026,Yashasvi Jaiswal-K,Batter,699,55.51,136.52,Support / Tail
+PL033,Liam Livingstone-P,All-Rounder,697,62.55,149.61,Explosive Finisher
+PL011,Aarav Kohli,Batter,672,51.19,148.02,Explosive Finisher
+PL018,Andre Russell-M,All-Rounder,650,53.23,151.39,Explosive Finisher
+PL001,Rohan Deshmukh,Batter,639,62.91,142.0,Support / Tail
+PL031,Shikhar Gill,Batter,634,53.0,145.41,Explosive Finisher
+PL017,Nitish Rana-Bose,Batter,631,61.17,141.8,Support / Tail
+PL024,Axar Patel-N,All-Rounder,615,56.91,142.36,Support / Tail
+PL021,Prithvi Shaw-V,Batter,610,53.44,149.51,Explosive Finisher
+PL032,Jonny Bairstow-L,Wicketkeeper,610,50.16,145.93,Explosive Finisher
+PL014,Dinesh Karthik-P,Wicketkeeper,577,54.42,145.71,Explosive Finisher
+PL023,Rishabh Malhotra,Wicketkeeper,558,55.91,140.41,Support / Tail
+PL008,Mahendra Iyer,Wicketkeeper,551,64.61,142.6,Support / Tail
+PL002,Ishan Kulkarni,Wicketkeeper,550,57.45,149.86,Explosive Finisher
+PL027,Jos Buttler-T,Wicketkeeper,544,66.18,143.16,Support / Tail
+PL012,Faf du Plessis-V,Batter,519,53.18,139.14,Support / Tail
+PL019,Sunil Narine-B,All-Rounder,479,52.19,148.3,Explosive Finisher
+PL036,Abhishek Sharma-B,All-Rounder,474,52.74,146.75,Explosive Finisher
+PL028,Sanju Rathore,Wicketkeeper,459,53.59,146.92,Explosive Finisher
+PL029,Riyan Parag-D,All-Rounder,457,62.14,146.01,Explosive Finisher
+PL013,Glenn Maxwell-K,All-Rounder,438,57.08,145.89,Explosive Finisher
+PL004,Hardik Pandya-Rao,All-Rounder,433,54.5,153.55,Explosive Finisher
+PL034,Sam Curran-R,All-Rounder,433,57.74,141.04,Support / Tail
+PL016,Shreyas Chatterjee,Batter,408,61.76,144.17,Support / Tail
+PL009,Ravindra Jadeja-Sen,All-Rounder,407,49.14,142.81,Support / Tail
+PL007,Devon Conway-Roy,Batter,371,51.75,140.0,Support / Tail
+PL035,Arshdeep Singh-T,Bowler,237,43.88,117.91,Support / Tail
+PL025,Kuldeep Yadav-R,Bowler,234,41.03,113.04,Support / Tail
+PL040,Bhuvneshwar Kumar-S,Bowler,223,49.33,108.25,Support / Tail
+PL020,Varun Chakravarthy-S,Bowler,222,50.45,116.84,Support / Tail
+PL030,Yuzvendra Chahal-G,Bowler,221,51.58,111.06,Support / Tail
+PL005,Vikram Bumrah,Bowler,207,46.38,115.64,Support / Tail
+PL015,Mohammed Siraj-Ali,Bowler,163,56.44,106.54,Support / Tail
+PL010,Deepak Chahar-Das,Bowler,155,55.48,111.51,Support / Tail
+PL039,Pat Cummins-Rao,Bowler,144,52.78,110.77,Support / Tail

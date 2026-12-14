@@ -1,0 +1,9 @@
+team_id,team_name,team_code,matches_played,wins,losses,win_pct,performance_tier,team_rank
+TM08,Hyderabad Sunrisers,HS,23,15,8,65.22,Playoff Contender,1
+TM02,Chennai Kings,CK,21,13,8,61.9,Playoff Contender,2
+TM07,Punjab Lions,PL,24,12,12,50.0,Mid-Table Competitive,3
+TM03,Bengaluru Challengers,BC,23,11,12,47.83,Mid-Table Competitive,4
+TM06,Rajasthan Royals,RR,21,10,11,47.62,Mid-Table Competitive,5
+TM01,Mumbai Titans,MT,22,10,12,45.45,Mid-Table Competitive,6
+TM05,Delhi Capitals,DC,23,10,13,43.48,Rebuilding,7
+TM04,Kolkata Knights,KK,23,9,14,39.13,Rebuilding,8

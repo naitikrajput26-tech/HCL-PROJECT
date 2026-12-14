@@ -1,0 +1,6 @@
+player_id,player_name,team_code,innings_played,not_outs,dismissals,total_runs,total_balls_known,missing_balls_innings,total_fours,total_sixes,batting_average,strike_rate
+PL003,Surya Bhosale,MT,22,5,17,830,570,0,84,26,48.82,145.61
+PL006,Ruturaj Nair,CK,21,6,15,746,535,0,47,40,49.73,139.44
+PL026,Yashasvi Jaiswal-K,RR,21,2,19,699,512,0,40,38,36.79,136.52
+PL011,Aarav Kohli,BC,23,2,21,672,454,0,38,32,32.0,148.02
+PL001,Rohan Deshmukh,MT,22,2,20,639,450,0,51,33,31.95,142.0

@@ -1,0 +1,25 @@
+season_year,player_id,player_name,team_code,innings_bowled,total_wickets,total_runs_conceded,bowling_average,economy_rate,economy_tier,wicket_rank
+2024,PL035,Arshdeep Singh-T,PL,8,14,187,13.36,7.63,Balanced (7.5-9.0),1
+2024,PL015,Mohammed Siraj-Ali,BC,7,13,202,15.54,7.77,Balanced (7.5-9.0),2
+2024,PL022,David Warner-J,DC,8,13,288,22.15,9.0,Balanced (7.5-9.0),3
+2024,PL018,Andre Russell-M,KK,8,12,254,21.17,8.47,Balanced (7.5-9.0),4
+2024,PL016,Shreyas Chatterjee,KK,8,12,252,21.0,8.54,Balanced (7.5-9.0),5
+2024,PL005,Vikram Bumrah,MT,7,11,208,18.91,7.56,Balanced (7.5-9.0),6
+2024,PL020,Varun Chakravarthy-S,KK,8,11,195,17.73,7.8,Balanced (7.5-9.0),7
+2024,PL010,Deepak Chahar-Das,CK,7,10,214,21.4,8.23,Balanced (7.5-9.0),8
+2024,PL019,Sunil Narine-B,KK,8,10,292,29.2,9.13,Expensive (>9.0),9
+2024,PL024,Axar Patel-N,DC,8,10,267,26.7,9.42,Expensive (>9.0),10
+2024,PL030,Yuzvendra Chahal-G,RR,7,9,193,21.44,7.42,Restrictive (<7.5),11
+2024,PL025,Kuldeep Yadav-R,DC,8,9,238,26.44,7.56,Balanced (7.5-9.0),12
+2024,PL039,Pat Cummins-Rao,HS,8,8,230,28.75,7.19,Restrictive (<7.5),13
+2024,PL009,Ravindra Jadeja-Sen,CK,7,8,199,24.88,7.28,Restrictive (<7.5),14
+2024,PL021,Prithvi Shaw-V,DC,8,8,217,27.13,9.04,Expensive (>9.0),15
+2024,PL040,Bhuvneshwar Kumar-S,HS,8,8,232,29.0,9.28,Expensive (>9.0),16
+2024,PL037,Travis Head-M,HS,8,8,299,37.38,9.44,Expensive (>9.0),17
+2024,PL026,Yashasvi Jaiswal-K,RR,7,8,196,24.5,9.48,Expensive (>9.0),18
+2024,PL033,Liam Livingstone-P,PL,8,7,278,39.71,8.78,Balanced (7.5-9.0),19
+2024,PL029,Riyan Parag-D,RR,7,7,248,35.43,8.96,Balanced (7.5-9.0),20
+2024,PL031,Shikhar Gill,PL,8,7,284,40.57,9.11,Expensive (>9.0),21
+2024,PL034,Sam Curran-R,PL,8,7,291,41.57,9.24,Expensive (>9.0),22
+2024,PL007,Devon Conway-Roy,CK,7,6,240,40.0,8.67,Balanced (7.5-9.0),23
+2024,PL001,Rohan Deshmukh,MT,7,6,174,29.0,8.7,Balanced (7.5-9.0),24

@@ -1,0 +1,8 @@
+test_case,status,details
+no_duplicate_keys,PASS,All PKs & natural keys unique
+no_missing_required_fields,PASS,"Missing required cells: bat=0, bwl=0, missing_flag_consistent=True"
+valid_value_ranges,PASS,"All numeric & domain ranges verified across players, batting, and bowling tables"
+referential_integrity_fact_to_dim,PASS,All 9 fact-to-dimension and match-to-date foreign keys resolved 100%
+python_equals_sql_league_totals,PASS,"Runs=20251, NotOuts=223, Wickets=763 match across CSV, SQLite, and kpis.json"
+sample_5_players_python_equals_sql,PASS,"Verified 5 benchmark players: runs, batting_average, and strike_rate identical"
+data_quality_log_complete,PASS,"13 cleaning rules logged, total rows affected=170"

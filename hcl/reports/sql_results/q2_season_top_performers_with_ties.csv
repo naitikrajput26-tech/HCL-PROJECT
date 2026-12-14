@@ -1,0 +1,16 @@
+season_year,player_id,player_name,team_code,innings,not_outs,season_runs,batting_average,strike_rate,season_rank,season_dense_rank
+2024,PL022,David Warner-J,DC,8,1,443,63.29,140.19,1,1
+2024,PL037,Travis Head-M,HS,8,3,345,69.0,149.35,2,2
+2024,PL031,Shikhar Gill,PL,8,4,279,69.75,143.08,3,3
+2024,PL038,Heinrich Klaasen-S,HS,8,1,277,39.57,129.44,4,4
+2024,PL017,Nitish Rana-Bose,KK,8,0,263,32.88,141.4,5,5
+2023,PL003,Surya Bhosale,MT,8,1,373,53.29,149.2,1,1
+2023,PL033,Liam Livingstone-P,PL,8,1,334,47.71,147.94,2,2
+2023,PL006,Ruturaj Nair,CK,7,3,285,71.25,140.39,3,3
+2023,PL001,Rohan Deshmukh,MT,8,1,281,40.14,141.92,4,4
+2023,PL026,Yashasvi Jaiswal-K,RR,7,2,266,53.2,131.03,5,5
+2022,PL022,David Warner-J,DC,8,1,356,50.86,137.98,1,1
+2022,PL038,Heinrich Klaasen-S,HS,7,0,335,47.86,148.48,2,2
+2022,PL011,Aarav Kohli,BC,8,0,311,38.88,150.24,3,3
+2022,PL037,Travis Head-M,HS,7,0,308,44.0,143.93,4,4
+2022,PL031,Shikhar Gill,PL,8,2,274,45.67,146.52,5,5

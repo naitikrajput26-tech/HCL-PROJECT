@@ -1,0 +1,122 @@
+{
+  "dataset_summary": {
+    "total_matches": 90,
+    "total_players": 40,
+    "total_teams": 8,
+    "total_batting_innings": 900,
+    "total_bowling_innings": 720,
+    "seasons_covered": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "overall_kpis": {
+    "total_runs_scored": 20251,
+    "total_not_outs": 223,
+    "overall_batting_average": 29.91,
+    "overall_strike_rate": 140.43,
+    "total_fours": 1521,
+    "total_sixes": 876,
+    "total_wickets_taken": 763,
+    "overall_bowling_economy": 8.71,
+    "missing_balls_faced_innings": 25,
+    "reconstructed_balls_bowled_innings": 18
+  },
+  "top_performers": {
+    "top_batter": {
+      "player_id": "PL022",
+      "player_name": "David Warner-J",
+      "total_runs": 1022,
+      "batting_average": 48.67,
+      "strike_rate": 141.75
+    },
+    "top_bowler": {
+      "player_id": "PL015",
+      "player_name": "Mohammed Siraj-Ali",
+      "total_wickets": 34,
+      "economy_rate": 7.77
+    }
+  },
+  "season_runs": [
+    {
+      "season_year": 2022,
+      "runs_scored": 6944
+    },
+    {
+      "season_year": 2023,
+      "runs_scored": 6526
+    },
+    {
+      "season_year": 2024,
+      "runs_scored": 6781
+    }
+  ],
+  "sample_5_players_verification": [
+    {
+      "player_id": "PL003",
+      "player_name": "Surya Bhosale",
+      "innings": 22,
+      "not_outs": 5,
+      "dismissals": 17,
+      "total_runs": 830,
+      "total_balls_known": 570,
+      "total_fours": 84,
+      "total_sixes": 26,
+      "batting_average": 48.82,
+      "strike_rate": 145.61
+    },
+    {
+      "player_id": "PL006",
+      "player_name": "Ruturaj Nair",
+      "innings": 21,
+      "not_outs": 6,
+      "dismissals": 15,
+      "total_runs": 746,
+      "total_balls_known": 535,
+      "total_fours": 47,
+      "total_sixes": 40,
+      "batting_average": 49.73,
+      "strike_rate": 139.44
+    },
+    {
+      "player_id": "PL026",
+      "player_name": "Yashasvi Jaiswal-K",
+      "innings": 21,
+      "not_outs": 2,
+      "dismissals": 19,
+      "total_runs": 699,
+      "total_balls_known": 512,
+      "total_fours": 40,
+      "total_sixes": 38,
+      "batting_average": 36.79,
+      "strike_rate": 136.52
+    },
+    {
+      "player_id": "PL011",
+      "player_name": "Aarav Kohli",
+      "innings": 23,
+      "not_outs": 2,
+      "dismissals": 21,
+      "total_runs": 672,
+      "total_balls_known": 454,
+      "total_fours": 38,
+      "total_sixes": 32,
+      "batting_average": 32.0,
+      "strike_rate": 148.02
+    },
+    {
+      "player_id": "PL001",
+      "player_name": "Rohan Deshmukh",
+      "innings": 22,
+      "not_outs": 2,
+      "dismissals": 20,
+      "total_runs": 639,
+      "total_balls_known": 450,
+      "total_fours": 51,
+      "total_sixes": 33,
+      "batting_average": 31.95,
+      "strike_rate": 142.0
+    }
+  ]
+}

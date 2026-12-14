@@ -1,0 +1,16 @@
+player_id,player_name,team_code,role,innings_played,not_outs,dismissals,total_runs,highest_score,batting_average,strike_rate,total_fours,total_sixes,run_rank,run_dense_rank
+PL022,David Warner-J,DC,Batter,23,2,21,1022,87,48.67,141.75,78,45,1,1
+PL037,Travis Head-M,HS,Batter,23,4,19,894,116,47.05,145.37,69,43,2,2
+PL038,Heinrich Klaasen-S,HS,Wicketkeeper,23,2,21,838,101,39.9,133.88,58,37,3,3
+PL003,Surya Bhosale,MT,Batter,22,5,17,830,106,48.82,145.61,84,26,4,4
+PL006,Ruturaj Nair,CK,Batter,21,6,15,746,94,49.73,139.44,47,40,5,5
+PL026,Yashasvi Jaiswal-K,RR,Batter,21,2,19,699,88,36.79,136.52,40,38,6,6
+PL033,Liam Livingstone-P,PL,All-Rounder,24,2,22,697,63,31.68,149.61,73,24,7,7
+PL011,Aarav Kohli,BC,Batter,23,2,21,672,105,32.0,148.02,38,32,8,8
+PL018,Andre Russell-M,KK,All-Rounder,23,2,21,650,77,30.95,151.39,49,25,9,9
+PL001,Rohan Deshmukh,MT,Batter,22,2,20,639,81,31.95,142.0,51,33,10,10
+PL031,Shikhar Gill,PL,Batter,24,9,15,634,106,42.27,145.41,33,34,11,11
+PL017,Nitish Rana-Bose,KK,Batter,23,3,20,631,80,31.55,141.8,50,31,12,12
+PL024,Axar Patel-N,DC,All-Rounder,23,7,16,615,76,38.44,142.36,41,31,13,13
+PL021,Prithvi Shaw-V,DC,Batter,23,3,20,610,104,30.5,149.51,56,17,14,14
+PL032,Jonny Bairstow-L,PL,Wicketkeeper,24,4,20,610,60,30.5,145.93,45,21,14,14

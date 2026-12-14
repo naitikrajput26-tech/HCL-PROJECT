@@ -1,0 +1,41 @@
+player_id,player_name,team_id,role,batting_style,bowling_style,nationality,age
+PL001,Rohan Deshmukh,TM01,Batter,Right-Hand Bat,Right-Arm Offbreak,India,31
+PL002,Ishan Kulkarni,TM01,Wicketkeeper,Left-Hand Bat,Does Not Bowl,India,26
+PL003,Surya Bhosale,TM01,Batter,Right-Hand Bat,Right-Arm Medium,India,30
+PL004,Hardik Pandya-Rao,TM01,All-Rounder,Right-Hand Bat,Right-Arm Fast-Medium,India,29
+PL005,Vikram Bumrah,TM01,Bowler,Right-Hand Bat,Right-Arm Fast,India,28
+PL006,Ruturaj Nair,TM02,Batter,Right-Hand Bat,Right-Arm Offbreak,India,27
+PL007,Devon Conway-Roy,TM02,Batter,Left-Hand Bat,Does Not Bowl,New Zealand,30
+PL008,Mahendra Iyer,TM02,Wicketkeeper,Right-Hand Bat,Right-Arm Medium,India,36
+PL009,Ravindra Jadeja-Sen,TM02,All-Rounder,Left-Hand Bat,Left-Arm Orthodox,India,32
+PL010,Deepak Chahar-Das,TM02,Bowler,Right-Hand Bat,Right-Arm Fast-Medium,India,29
+PL011,Aarav Kohli,TM03,Batter,Right-Hand Bat,Right-Arm Medium,India,33
+PL012,Faf du Plessis-V,TM03,Batter,Right-Hand Bat,Legbreak,South Africa,34
+PL013,Glenn Maxwell-K,TM03,All-Rounder,Right-Hand Bat,Right-Arm Offbreak,Australia,31
+PL014,Dinesh Karthik-P,TM03,Wicketkeeper,Right-Hand Bat,Does Not Bowl,India,35
+PL015,Mohammed Siraj-Ali,TM03,Bowler,Right-Hand Bat,Right-Arm Fast,India,28
+PL016,Shreyas Chatterjee,TM04,Batter,Right-Hand Bat,Legbreak,India,29
+PL017,Nitish Rana-Bose,TM04,Batter,Left-Hand Bat,Right-Arm Offbreak,India,28
+PL018,Andre Russell-M,TM04,All-Rounder,Right-Hand Bat,Right-Arm Fast,West Indies,33
+PL019,Sunil Narine-B,TM04,All-Rounder,Left-Hand Bat,Right-Arm Offbreak,West Indies,34
+PL020,Varun Chakravarthy-S,TM04,Bowler,Right-Hand Bat,Legbreak Googly,India,30
+PL021,Prithvi Shaw-V,TM05,Batter,Right-Hand Bat,Right-Arm Offbreak,India,25
+PL022,David Warner-J,TM05,Batter,Left-Hand Bat,Legbreak,Australia,34
+PL023,Rishabh Malhotra,TM05,Wicketkeeper,Left-Hand Bat,Does Not Bowl,India,27
+PL024,Axar Patel-N,TM05,All-Rounder,Left-Hand Bat,Left-Arm Orthodox,India,29
+PL025,Kuldeep Yadav-R,TM05,Bowler,Left-Hand Bat,Left-Arm Wrist Spin,India,28
+PL026,Yashasvi Jaiswal-K,TM06,Batter,Left-Hand Bat,Legbreak,India,23
+PL027,Jos Buttler-T,TM06,Wicketkeeper,Right-Hand Bat,Does Not Bowl,England,32
+PL028,Sanju Rathore,TM06,Wicketkeeper,Right-Hand Bat,Does Not Bowl,India,29
+PL029,Riyan Parag-D,TM06,All-Rounder,Right-Hand Bat,Legbreak,India,23
+PL030,Yuzvendra Chahal-G,TM06,Bowler,Right-Hand Bat,Legbreak Googly,India,31
+PL031,Shikhar Gill,TM07,Batter,Left-Hand Bat,Right-Arm Offbreak,India,34
+PL032,Jonny Bairstow-L,TM07,Wicketkeeper,Right-Hand Bat,Does Not Bowl,England,31
+PL033,Liam Livingstone-P,TM07,All-Rounder,Right-Hand Bat,Legbreak,England,29
+PL034,Sam Curran-R,TM07,All-Rounder,Left-Hand Bat,Left-Arm Fast-Medium,England,26
+PL035,Arshdeep Singh-T,TM07,Bowler,Left-Hand Bat,Left-Arm Fast-Medium,India,25
+PL036,Abhishek Sharma-B,TM08,All-Rounder,Left-Hand Bat,Left-Arm Orthodox,India,24
+PL037,Travis Head-M,TM08,Batter,Left-Hand Bat,Right-Arm Offbreak,Australia,29
+PL038,Heinrich Klaasen-S,TM08,Wicketkeeper,Right-Hand Bat,Does Not Bowl,South Africa,31
+PL039,Pat Cummins-Rao,TM08,Bowler,Right-Hand Bat,Right-Arm Fast,Australia,30
+PL040,Bhuvneshwar Kumar-S,TM08,Bowler,Right-Hand Bat,Right-Arm Fast-Medium,India,33
